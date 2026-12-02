@@ -89,7 +89,7 @@ text("conditions","Do you have any ongoing medical conditions?","e.g. None, or l
 pick("smokeOrVape","Do you smoke or vape?",YN)]}),
 h2&&!valid2&&(0,n.jsx)("p",{className:"mt-6 text-[0.85rem] text-center",style:{color:"#b4553f"},children:"Please answer the questions marked above."}),
 (0,n.jsxs)("div",{className:"flex flex-wrap items-center justify-center gap-3 mt-10",children:[(0,n.jsx)("button",{type:"button",className:"btn btn-ghost btn-lg",onClick:()=>{setSt(1),toTop()},disabled:p,children:"Back"}),
-(0,n.jsx)("button",{type:"submit",className:"btn btn-gold btn-lg",disabled:p,style:{opacity:p?.6:1},children:p?"One moment…":"Continue"})]})]})})});
+(0,n.jsx)("button",{type:"submit",className:"btn btn-gold btn-lg",disabled:p,style:{opacity:p?.6:1},children:p?"One moment…":"Submit"})]})]})})});
 return(0,n.jsx)("div",{style:{paddingTop:"7rem",paddingBottom:"4rem"},children:(0,n.jsx)("div",{className:"container-narrow w-full",children:(0,n.jsxs)("form",{onSubmit:next,noValidate:!0,className:"mx-auto",style:{maxWidth:"40rem"},children:[
 ...head("Book a consultation",1),
 (0,n.jsx)("div",{className:"grid gap-3 mt-8",children:step1.map((e,t)=>(0,n.jsxs)("button",{type:"button",className:"w-full text-left rounded-2xl px-5 py-4 text-[1rem] transition-all duration-300 border flex items-start gap-3",style:l[t]?{borderColor:"var(--gold)",background:"color-mix(in oklab, var(--gold) 12%, var(--paper))",color:"var(--ink)"}:{borderColor:h&&!l[t]?"#b4553f":"var(--color-border-hair)",background:"var(--paper)",color:"var(--ink-soft)"},role:"checkbox","aria-checked":!!l[t],onClick:()=>u(e=>{let o=[...e];return o[t]=!o[t],o}),children:[(0,n.jsx)(Box,{checked:!!l[t]}),(0,n.jsx)("span",{children:e})]},e))}),
