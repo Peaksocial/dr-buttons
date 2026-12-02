@@ -40,7 +40,7 @@ errs={firstName:c.firstName.trim()?"":"Please enter your first name.",lastName:c
 herrs={concern:hx.concern.trim()?"":"Please tell us briefly what you'd like to talk about.",duration:hx.duration?"":"Please choose an answer.",seenBefore:hx.seenBefore?"":"Please choose an answer.",pregnancy:hx.pregnancy?"":"Please choose an answer.",psychosisHistory:hx.psychosisHistory?"":"Please choose an answer.",smokeOrVape:hx.smokeOrVape?"":"Please choose an answer."},
 allTicked=step1.every((e,t)=>l[t]),valid=allTicked&&Object.values(errs).every(e=>!e),valid2=Object.values(herrs).every(e=>!e);
 function next(t){t.preventDefault(),m(!0),valid&&(setSt(2),toTop())}
-async function submit(t){if(t.preventDefault(),m2(!0),!valid||!valid2||p)return;y(!0);
+async function submit(t){if(t.preventDefault(),m2(!0),!valid||!valid2||p)return;y(!0);try{window.fbq&&window.fbq("track","CompleteRegistration")}catch{}
 let a={firstName:c.firstName.trim(),lastName:c.lastName.trim(),email:c.email.trim(),mobile:c.mobile.trim(),state:c.state},full={...a,dob:c.dob,street:c.street.trim(),suburb:c.suburb.trim(),city:c.city.trim(),postcode:c.postcode.trim(),medicare:c.medicare.replace(/\D/g,""),medicareIrn:c.medicareIrn},
 history=Object.fromEntries(Object.entries(hx).map(([k,v])=>[k,String(v).trim()])),ok=confirmedFrom(o,hx),
 body=JSON.stringify({...full,treatment:i.name,criteria:i.criteria,criteriaConfirmed:ok,history});
